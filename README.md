@@ -32,10 +32,10 @@ Radar IA se alimenta con tres automatizaciones de OpenCode (zona horaria `Americ
 | Automatización | Horario | Qué hace |
 |---|---|---|
 | `Radar IA – borrador semanal` | Lunes 18:00 | Busca noticias y lanzamientos de IA de los últimos 7 días y escribe `ediciones/AAAA-MM-DD.md` con la plantilla de `plantilla-edicion.md`. |
-| `Radar IA – revisión y publicación` | Martes 08:00 | Revisa enlaces, genera `ediciones/AAAA-MM-DD-beehiiv.md`, ejecuta `scripts/generar_web.py` y hace push a `main` para GitHub Pages. |
+| `Radar IA – revisión, publicación y envío` | Martes 08:00 | Revisa enlaces, genera `ediciones/AAAA-MM-DD-beehiiv.md`, ejecuta `scripts/generar_web.py`, hace push a `main` para GitHub Pages y envía la edición desde Beehiiv con la sesión iniciada. |
 | `Radar IA – archivo mensual` | Día 1, 09:00 | Actualiza `ediciones/index.md` con el resumen del mes. |
 
-**Flujo de aprobación:** las automatizaciones nunca envían correos. El archivo `-beehiiv.md` queda listo para que Luis lo revise y lo pegue manualmente en Beehiiv.
+**Envío:** la automatización del martes publica en la web y envía el correo a «Todos los suscriptores gratuitos» desde la sesión ya iniciada de Beehiiv. Si la sesión caduca o aparece verificación/2FA, se detiene y avisa; no intenta saltarse esos controles. El borrador antiguo «Nueva publicación» del 4 de septiembre no se toca.
 
 Para generar o regenerar las páginas HTML sin esperar a la automatización:
 
