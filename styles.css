@@ -162,10 +162,17 @@ button span {
 }
 
 .form-note,
+.form-fallback,
 .form-success {
   margin: 10px 0 0;
   color: var(--muted);
   font-size: 0.82rem;
+}
+
+.form-fallback a {
+  color: var(--ink);
+  font-weight: 700;
+  text-underline-offset: 3px;
 }
 
 .form-success {
@@ -241,6 +248,97 @@ h2 {
   line-height: 1.5;
 }
 
+.sample {
+  padding-block: 78px 84px;
+  border-top: 1px solid var(--line);
+}
+
+.sample-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 0.55fr);
+  align-items: end;
+  gap: 36px;
+}
+
+.sample-header .eyebrow {
+  margin-bottom: 14px;
+}
+
+.sample h2 {
+  max-width: 700px;
+  margin: 0;
+  font-size: clamp(2rem, 4.5vw, 3.6rem);
+  line-height: 1;
+}
+
+.sample-intro {
+  max-width: 340px;
+  margin: 0 0 4px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.sample-tools {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 38px 0 0;
+  padding: 24px 0;
+  list-style: none;
+  border-block: 1px solid var(--line);
+}
+
+.sample-tools li {
+  padding-right: 26px;
+}
+
+.sample-tools li + li {
+  padding-left: 26px;
+  border-left: 1px solid var(--line);
+}
+
+.sample-label {
+  margin: 0 0 14px;
+  color: #6a7940;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.sample-tools h3 {
+  margin: 0 0 9px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.25rem;
+}
+
+.sample-tools h3 a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+
+.sample-tools li > p:last-child,
+.sample-case > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.sample-case {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.35fr) minmax(0, 1fr);
+  gap: 24px;
+  padding-block: 24px 0;
+}
+
+.sample-case .sample-label {
+  margin: 0;
+}
+
+.sample-note {
+  margin: 22px 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
 footer {
   padding-block: 25px 40px;
   color: var(--muted);
@@ -290,6 +388,40 @@ footer {
     padding-left: 0;
     border-top: 1px solid var(--line);
     border-left: 0;
+  }
+
+  .sample {
+    padding-block: 56px 62px;
+  }
+
+  .sample-header,
+  .sample-tools,
+  .sample-case {
+    grid-template-columns: 1fr;
+  }
+
+  .sample-header {
+    gap: 18px;
+  }
+
+  .sample-tools {
+    gap: 0;
+    margin-top: 28px;
+  }
+
+  .sample-tools li {
+    padding: 18px 0;
+  }
+
+  .sample-tools li + li {
+    padding-left: 0;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+
+  .sample-case {
+    gap: 12px;
+    padding-top: 20px;
   }
 
   h2 {
