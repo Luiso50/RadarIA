@@ -6,4 +6,4 @@ Cada edición se guarda como `ediciones/AAAA-MM-DD.md` y se publica en HTML con 
 
 | Fecha | Título | Estado |
 |---|---|---|
-| — | — | Sin ediciones todavía |
+| 2026-12-08 | Pillowfort, voz en tiempo real y Claude en la muñeca: lo que cayó esta semana | Publicado en web |
